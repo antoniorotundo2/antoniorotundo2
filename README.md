@@ -19,7 +19,7 @@ Most of my work is hands-on and full-stack in the broadest sense: real hardware,
 ## 👨‍💻 About me
 
 - 🎓 **MSc in Computer Science and Engineering** at the University of Bologna (thesis in Project Management), after a BSc in Computer and Telecommunications Engineering (thesis on the SPID authentication methodology)
-- 🐧 Open source since the beginning: contributed to the **Sabayon Linux** distribution (kernel and system modules) and have been a freelance **beta tester** since 2011
+- 🐧 Open source since the beginning: contributed to the **Sabayon Linux** distribution (kernel and system modules)
 - 🛡️ Former **IT systems analyst** at the University of Molise - network security, access control, GDPR compliance, forensics tooling
 - 🌐 Former **web developer & information systems manager** (HTML, JavaScript, PHP, ERP)
 - 📜 Certifications: Red Hat technical overviews (OpenStack, Ansible, Containers, Virtualization, RHEL), ECDL - 🇬🇧 English C1/C2
