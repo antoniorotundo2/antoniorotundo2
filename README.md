@@ -23,7 +23,6 @@ Most of my work is hands-on and full-stack in the broadest sense: real hardware,
 - 🛡️ Former **IT systems analyst** at the University of Molise - network security, access control, GDPR compliance, forensics tooling
 - 🌐 Former **web developer & information systems manager** (HTML, JavaScript, PHP, ERP)
 - 📜 Certifications: Red Hat technical overviews (OpenStack, Ansible, Containers, Virtualization, RHEL), ECDL - 🇬🇧 English C1/C2
-- 💼 Open to roles as **IT Project Manager · Embedded Software Engineer · .NET Developer · Scala Developer · Data Scientist**
 
 ## 📌 Featured projects
 
@@ -65,5 +64,3 @@ Most of my work is hands-on and full-stack in the broadest sense: real hardware,
 - 💼 LinkedIn: [in/eng-antoniorotundo](https://www.linkedin.com/in/eng-antoniorotundo)
 - 🌐 Portfolio: [portfolio-fh9p.onrender.com](https://portfolio-fh9p.onrender.com)
 - ✉️ Contact: [portfolio-fh9p.onrender.com/#contact](https://portfolio-fh9p.onrender.com/#contact)
-
-**🌱 Building something at the intersection of LLM evaluation, IoT, or AI agents? I'd love to chat.**
